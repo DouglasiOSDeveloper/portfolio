@@ -7,13 +7,13 @@
   },
   "hero": {
     "kicker": "Portfolio",
-    "title": "Mobile Software Engineer",
+    "title": "Mobile & Full-Stack Software Engineer",
     "desc": "I build mobile products and digital platforms end to end, with deep native iOS expertise and hands-on experience with Flutter, React/TypeScript, Node.js, and AWS.",
     "chips": [
       "iOS • Swift • SwiftUI",
       "Flutter • Dart",
       "Full‑Stack • AWS",
-      "7+ years of experience"
+      "4+ years of experience"
     ],
     "cta": {
       "github": "View GitHub",
@@ -25,7 +25,7 @@
   "about": {
     "kicker": "About",
     "title": "Mobile‑first, with deep iOS expertise and end‑to‑end ownership",
-    "desc": "Software Engineer with <b>7+ years</b> of experience across mobile products and digital platforms. My core expertise is <b>native iOS</b> with Swift, SwiftUI, and UIKit, complemented by Flutter/Dart, React/TypeScript, Node.js, and AWS. I work from discovery and architecture through development, testing, CI/CD, and production releases, connecting engineering with <b>Product and UX/UI</b>. I also bring complementary experience in design, analytics, and marketing automation.",
+    "desc": "Software Engineer with <b>4+ years</b> of experience building mobile and web products end to end: from <b>native iOS</b> (Swift, SwiftUI, UIKit) or Flutter apps to Node.js backends and AWS infrastructure. I have shipped apps to the App Store and Google Play in healthcare (Hapvida), mobility and B2B platforms, working in teams of 3–7 people alongside <b>Product and UX/UI</b>.",
     "qualsTitle": "How I work",
     "quals": [
       "Technical ownership",
@@ -63,14 +63,14 @@
       "selectapp": {
         "role": "Software Engineer - Contractor",
         "company": "SelectApp Mobility / AutoPop - Remote",
-        "period": "Jun 2025 – Present",
-        "headline": "Cross-stack work across a mobility and assistance ecosystem, from mobile applications to AWS production releases.",
+        "period": "2024 – Present",
+        "headline": "End-to-end work on AutoPop and AutoPop Parceiro, roadside-assistance apps live on the App Store and Google Play.",
         "bullets": [
-          "End-to-end development with iOS (Swift/SwiftUI/UIKit), Flutter/Dart, React/TypeScript/Vite, and a Node.js/MySQL/AWS backend.",
-          "Implemented and maintained authentication, maps, and geolocation flows using MapKit/CoreLocation, location permissions, address search, and responsive behavior across web and mobile.",
-          "Integrated REST APIs and WebSockets, maintained client-server contracts, handled errors, and supported schema migrations and data reconciliation with MySQL/Amazon RDS.",
-          "Contributed to context-oriented architecture, feature flags, and backward-compatible transitions between versions.",
-          "Managed staging/production releases with preflight checks, readiness validation, smoke tests, canary rollouts, rollback, and root-cause analysis; deployed frontend applications through S3/CloudFront."
+          "Built the customer and partner apps: a platform connecting drivers to tow trucks, locksmiths and tire shops, with quotes, chat, real-time tracking and card/PIX payments.",
+          "Authentication, maps and geolocation flows with MapKit/CoreLocation: permissions, address search and provider-to-customer navigation.",
+          "App integration with the Node.js and MySQL (Amazon RDS) backend over REST and WebSockets, including API contracts, database migrations and error handling.",
+          "Structured the staging/production release process on AWS with smoke tests, canary rollouts and rollback, making deploys more predictable and safe.",
+          "Feature flags to ship features in stages without breaking older app versions still in use."
         ],
         "tech": [
           "Swift",
@@ -91,37 +91,38 @@
         ]
       },
       "thifi": {
-        "role": "Manager & Full‑Stack Developer",
+        "role": "Full-Stack Developer (Freelance)",
         "company": "ThiFi Agency - Remote",
-        "period": "Jan 2025 – Present",
-        "headline": "Technical leadership and full-stack development across digital products, combining architecture, cloud, product, and UX/UI.",
+        "period": "2023 – Present",
+        "headline": "Web and mobile products for clients in digital media, real estate and small businesses, from technical definition to production.",
         "bullets": [
-          "Coordinated architecture, frontend, backend, cloud, integrations, documentation, and collaboration across engineering, design, and product.",
-          "On IMOB, evolved frontend/backend systems, authentication and user management with Amazon Cognito, and infrastructure as code with CloudFormation/AWS CLI.",
-          "Performed type checks, builds, automated tests, and smoke tests; investigated backend failures, applied patches, and validated runtime behavior before releases.",
-          "On OneMedia, developed features with Next.js, React, Tailwind CSS, and Firebase, including integrations with Google Maps, Instagram, WhatsApp Business, and payment gateways."
+          "Tech lead on projects with teams of 3–7 people (development, design and product), owning architecture, timelines and documentation.",
+          "OneMedia: SaaS digital-media (DOOH) platform in Next.js, React and Firebase, with screen and content management, the OneMedia Player that displays content on screens, and Google Maps, Instagram, WhatsApp Business and payment integrations.",
+          "Escala IMOB: real-estate platform with Amazon Cognito authentication, infrastructure as code (CloudFormation) and automated tests before each release.",
+          "Rent4Moms: baby-gear rental platform with a public storefront and a full admin (quotes, reservations, physical inventory, delivery, cleaning, maintenance, reports) in React, TypeScript and Vite, with 39 test files (Vitest), zero-warning lint and automated pre-release checks.",
+          "Institutional websites and landing pages for clinics, professionals and small businesses with React/Next.js, SEO and Vercel deploys."
         ],
         "tech": [
           "Next.js",
           "React",
           "TypeScript",
+          "Vite",
+          "Vitest",
           "Node.js",
           "Firebase",
           "AWS Cognito",
           "CloudFormation",
-          "AWS CLI",
           "Tailwind",
           "Google Maps",
-          "APIs",
-          "CI/CD",
-          "Figma"
+          "SEO",
+          "Vercel"
         ]
       },
       "hapvida": {
         "role": "iOS Developer - Contractor",
         "company": "Hapvida Saúde - Remote",
         "period": "Jun 2022 – Jun 2023",
-        "headline": "Developed iOS features for a healthcare product in collaboration with innovation, product, and design teams.",
+        "headline": "Developed iOS features for the app of one of Brazil's largest health insurers, with innovation, product and design teams.",
         "bullets": [
           "Implemented and maintained the digital prescription module and evolved critical application journeys.",
           "Integrated REST APIs, handled state management and errors, and improved reliability across critical flows.",
@@ -130,7 +131,7 @@
         "tech": ["Swift", "UIKit", "REST APIs", "MVVM", "HIG", "Accessibility", "Git", "Agile"]
       },
       "academy": {
-        "role": "iOS Developer",
+        "role": "Apple Platforms Developer (training program)",
         "company": "Apple Developer Academy / UCB - On-site",
         "period": "Mar 2021 – Dec 2022",
         "headline": "Immersive Apple-platform development program covering discovery and prototyping through development, testing, and product demos.",
@@ -184,10 +185,10 @@
     },
     "items": {
       "autopop": {
-        "summary": "Mobility and assistance ecosystem spanning iOS, Flutter, web, backend services, and AWS release operations.",
+        "summary": "Roadside-assistance platform with customer and partner apps live on the App Store and Google Play, plus web, Node.js backend and AWS.",
         "details": [
-          "Critical authentication, mapping, and geolocation flows across mobile and web.",
-          "REST/WebSockets, MySQL/RDS, feature flags, canary releases, smoke tests, and production rollback workflows."
+          "Quotes, chat, real-time tracking and card/PIX payments; authentication, maps and geolocation flows.",
+          "REST/WebSockets, MySQL/RDS, feature flags, canary releases, smoke tests and rollback."
         ]
       },
       "imob": {
@@ -240,10 +241,10 @@
         ]
       },
       "iss-tracker": {
-        "summary": "iOS application that tracks the International Space Station in real time on a map.",
+        "summary": "iOS app that shows the International Space Station in real time and draws its orbit on the map.",
         "details": [
-          "CoreLocation and MapKit for location and map visualization.",
-          "Delegate patterns and protocol-oriented programming within the Apple ecosystem."
+          "Consumes a REST API and refreshes the position about every second.",
+          "UIKit, MapKit geodesic polyline for the orbit, favorites and settings."
         ]
       },
       "hybris": {
@@ -254,10 +255,38 @@
         ]
       },
       "stretch-quest": {
-        "summary": "Posture and flexibility app with RPG-inspired progression, animations, and scoring mechanics.",
+        "summary": "Gamified stretching app with points, rewards and Game Center leaderboards, built on a testable architecture.",
         "details": [
-          "Hybrid UIKit and SwiftUI interface.",
-          "Gamification applied to stretching and health routines."
+          "UIKit with Coordinators + MVVM; business rules isolated in a Core module of use cases and repositories.",
+          "Core Data persistence, unit and integration tests, notifications."
+        ]
+      },
+      "rent4moms": {
+        "summary": "Baby-gear rental platform: public storefront plus a full admin for quotes, reservations, inventory, delivery, cleaning and maintenance.",
+        "details": [
+          "React, TypeScript, Vite and React Router, with 39 test files (Vitest) and zero-warning lint.",
+          "Automated pre-release checks, operations guide, runbooks and accessibility documentation."
+        ]
+      },
+      "swift-concurrency": {
+        "summary": "Swift package comparing async/await and Combine side by side in real iOS scenarios.",
+        "details": [
+          "SwiftUI example app with modules split via Swift Package Manager and offline mocks.",
+          "Tests with XCTest and Swift Testing."
+        ]
+      },
+      "prodcast": {
+        "summary": "SwiftUI app to plan and record podcasts, with scripts, a teleprompter and reminders.",
+        "details": [
+          "Core Data persistence and local notifications.",
+          "Unit and UI tests running in CI with GitHub Actions."
+        ]
+      },
+      "infinite-runner": {
+        "summary": "Endless runner game with procedural generation and Game Center leaderboards.",
+        "details": [
+          "SpriteKit physics, camera, parallax backgrounds and HUD.",
+          "Leaderboards for candies collected and distance reached."
         ]
       }
     }
