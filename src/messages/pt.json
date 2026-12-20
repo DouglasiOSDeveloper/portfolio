@@ -25,7 +25,7 @@
   "about": {
     "kicker": "Sobre",
     "title": "Mobile‑first, com profundidade em iOS e visão end‑to‑end",
-    "desc": "Engenheiro de Software mobile e full-stack com <b>4+ anos</b> entregando produtos de ponta a ponta: apps <b>iOS nativos</b> (Swift/SwiftUI) e Flutter, backends em Node.js e infraestrutura na AWS. Hoje desenvolvo os apps AutoPop (cliente e parceiro), publicados na App Store e no Google Play, e já atuei no app da Hapvida, uma das maiores operadoras de saúde do Brasil. Trabalho em times de 3 a 7 pessoas junto a <b>Produto e Design</b>, com foco em arquitetura testável (MVVM-C, Clean Architecture) e releases seguros.",
+    "desc": "Engenheiro de Software mobile e full-stack com <b>4+ anos</b> entregando produtos de ponta a ponta: apps <b>iOS nativos</b> (Swift/SwiftUI) e Flutter, backends em Node.js e infraestrutura na AWS. Hoje desenvolvo os apps AutoPop (cliente e parceiro), publicados na App Store e no Google Play, e já atuei no app da Hapvida, a maior operadora de saúde do Brasil. Trabalho em times de 3 a 7 pessoas junto a <b>Produto e Design</b>, com foco em arquitetura testável (MVVM-C, Clean Architecture) e releases seguros, somando mais de 1.000 pull requests entregues nos últimos 18 meses.",
     "qualsTitle": "Como trabalho",
     "quals": [
       "Ownership técnico",
@@ -69,7 +69,8 @@
           "Desenvolvimento dos apps de cliente e de parceiro: plataforma que conecta motoristas a guinchos, chaveiros e borracharias, com orçamento, chat, rastreamento em tempo real e pagamento por cartão ou PIX.",
           "Fluxos de autenticação, mapas e geolocalização com MapKit/CoreLocation: permissões, busca de endereços e deslocamento do prestador até o cliente.",
           "Integração dos apps com o backend em Node.js e MySQL (Amazon RDS) via REST e WebSockets, incluindo contratos de API, migrações de banco e tratamento de erros.",
-          "Estruturação do processo de release em homologação e produção na AWS, com smoke tests, lançamento gradual (canary) e rollback, tornando os deploys mais previsíveis e seguros.",
+          "Criação do pipeline de publicação no GitHub Actions que, com um único comando, publica API, painel administrativo (React), site (Flutter Web) e app Android assinado em cerca de 10 a 15 minutos, com snapshot automático do banco antes das migrations e credenciais AWS temporárias (OIDC); já usado em mais de 75 publicações.",
+          "Mais de 380 pull requests entregues nos apps, no backend e na web da plataforma, com smoke tests, lançamento gradual (canary) e rollback.",
           "Feature flags para lançar funcionalidades em etapas sem quebrar versões antigas dos apps ainda em uso."
         ],
         "tech": [
@@ -94,13 +95,13 @@
         "role": "Desenvolvedor Full-Stack (Freelancer)",
         "company": "ThiFi Agency - Remoto",
         "period": "2023 – Atual",
-        "headline": "Produtos web e mobile para clientes de gestão de mídia, mercado imobiliário e pequenas e médias empresas, da definição técnica à entrega em produção.",
+        "headline": "Produtos web e mobile para clientes de gestão de mídia, mercado imobiliário e pequenas e médias empresas, da definição técnica à entrega em produção, com mais de 480 pull requests entregues.",
         "bullets": [
           "Liderança técnica de projetos com times de 3 a 7 pessoas (desenvolvimento, design e produto), cuidando de arquitetura, prazos e documentação.",
-          "OneMedia: plataforma SaaS de mídia digital (DOOH) em Next.js, React e Firebase, com gestão de telas e conteúdos, o OneMedia Player que exibe os conteúdos nas telas e integrações com Google Maps, Instagram, WhatsApp Business e gateways de pagamento.",
+          "OneMedia: plataforma SaaS de mídia digital (DOOH) usada por 20 empresas (média de 500 registros e centenas de transações por empresa), em Next.js, React e Firebase, com gestão de telas e conteúdos, o OneMedia Player que exibe os conteúdos nas telas e integrações com Google Maps, Instagram, WhatsApp Business e gateways de pagamento.",
           "Escala IMOB: plataforma imobiliária com autenticação via Amazon Cognito, infraestrutura como código (CloudFormation) e testes automatizados antes de cada release.",
           "Rent4Moms: plataforma de locação de produtos infantis com site público e painel administrativo completo (orçamentos, reservas, estoque físico, entregas, higienização, manutenção e relatórios) em React, TypeScript e Vite, com 39 arquivos de testes (Vitest), lint sem warnings e checagens automáticas antes de cada publicação.",
-          "Sites institucionais e landing pages para clínicas, profissionais liberais e pequenos negócios, com React/Next.js, SEO e deploy na Vercel."
+          "8 sites institucionais e landing pages para clínicas, profissionais liberais e pequenos negócios, com React/Next.js, SEO e deploy na Vercel."
         ],
         "tech": [
           "Next.js",
@@ -122,7 +123,7 @@
         "role": "iOS Developer - Contractor",
         "company": "Hapvida Saúde - Remoto",
         "period": "Jun 2022 – Jun 2023",
-        "headline": "Desenvolvimento de funcionalidades iOS no app de uma das maiores operadoras de saúde do Brasil, junto aos times de inovação, produto e design.",
+        "headline": "Desenvolvimento de funcionalidades iOS no app da Hapvida, a maior operadora de saúde do Brasil, com mais de 8 milhões de beneficiários, junto aos times de inovação, produto e design.",
         "bullets": [
           "Implementação e manutenção do módulo de prescrição digital e evolução de jornadas críticas do aplicativo.",
           "Integração de APIs REST, gerenciamento de estado, tratamento de erros e melhorias de confiabilidade.",
@@ -199,7 +200,7 @@
         ]
       },
       "onemedia": {
-        "summary": "Plataforma digital modular com painéis e integrações para operação de mídia OOH.",
+        "summary": "Plataforma de mídia DOOH usada por 20 empresas, com painéis e integrações para a operação de mídia OOH.",
         "details": [
           "Desenvolvimento full‑stack com Next.js, React, Tailwind CSS e Firebase.",
           "Integrações com Google Maps, Instagram, WhatsApp Business e gateways de pagamento, além de arquitetura, documentação e code review."

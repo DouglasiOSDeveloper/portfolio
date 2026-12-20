@@ -25,7 +25,7 @@
   "about": {
     "kicker": "About",
     "title": "Mobile‑first, with deep iOS expertise and end‑to‑end ownership",
-    "desc": "Mobile and full-stack Software Engineer with <b>4+ years</b> shipping products end to end: <b>native iOS</b> (Swift/SwiftUI) and Flutter apps, Node.js backends and AWS infrastructure. I currently build the AutoPop apps (customer and partner), live on the App Store and Google Play, and previously worked on the app of Hapvida, one of Brazil's largest health insurers. I work in teams of 3–7 people with <b>Product and Design</b>, focusing on testable architecture (MVVM-C, Clean Architecture) and safe releases.",
+    "desc": "Mobile and full-stack Software Engineer with <b>4+ years</b> shipping products end to end: <b>native iOS</b> (Swift/SwiftUI) and Flutter apps, Node.js backends and AWS infrastructure. I currently build the AutoPop apps (customer and partner), live on the App Store and Google Play, and previously worked on the app of Hapvida, Brazil's largest health insurer. I work in teams of 3–7 people with <b>Product and Design</b>, focusing on testable architecture (MVVM-C, Clean Architecture) and safe releases, with 1,000+ pull requests delivered in the last 18 months.",
     "qualsTitle": "How I work",
     "quals": [
       "Technical ownership",
@@ -69,7 +69,8 @@
           "Built the customer and partner apps: a platform connecting drivers to tow trucks, locksmiths and tire shops, with quotes, chat, real-time tracking and card/PIX payments.",
           "Authentication, maps and geolocation flows with MapKit/CoreLocation: permissions, address search and provider-to-customer navigation.",
           "App integration with the Node.js and MySQL (Amazon RDS) backend over REST and WebSockets, including API contracts, database migrations and error handling.",
-          "Structured the staging/production release process on AWS with smoke tests, canary rollouts and rollback, making deploys more predictable and safe.",
+          "Built the GitHub Actions release pipeline that publishes the API, admin panel (React), website (Flutter Web) and signed Android app with a single command in about 10–15 minutes, with an automatic database snapshot before migrations and temporary AWS credentials (OIDC); used in 75+ releases.",
+          "380+ pull requests delivered across the apps, backend and web, with smoke tests, canary rollouts and rollback.",
           "Feature flags to ship features in stages without breaking older app versions still in use."
         ],
         "tech": [
@@ -94,13 +95,13 @@
         "role": "Full-Stack Developer (Freelance)",
         "company": "ThiFi Agency - Remote",
         "period": "2023 – Present",
-        "headline": "Web and mobile products for clients in digital media, real estate and small businesses, from technical definition to production.",
+        "headline": "Web and mobile products for clients in digital media, real estate and small businesses, from technical definition to production, with 480+ pull requests delivered.",
         "bullets": [
           "Tech lead on projects with teams of 3–7 people (development, design and product), owning architecture, timelines and documentation.",
-          "OneMedia: SaaS digital-media (DOOH) platform in Next.js, React and Firebase, with screen and content management, the OneMedia Player that displays content on screens, and Google Maps, Instagram, WhatsApp Business and payment integrations.",
+          "OneMedia: SaaS digital-media (DOOH) platform used by 20 companies (around 500 records and hundreds of transactions each), in Next.js, React and Firebase, with screen and content management, the OneMedia Player that displays content on screens, and Google Maps, Instagram, WhatsApp Business and payment integrations.",
           "Escala IMOB: real-estate platform with Amazon Cognito authentication, infrastructure as code (CloudFormation) and automated tests before each release.",
           "Rent4Moms: baby-gear rental platform with a public storefront and a full admin (quotes, reservations, physical inventory, delivery, cleaning, maintenance, reports) in React, TypeScript and Vite, with 39 test files (Vitest), zero-warning lint and automated pre-release checks.",
-          "Institutional websites and landing pages for clinics, professionals and small businesses with React/Next.js, SEO and Vercel deploys."
+          "8 institutional websites and landing pages for clinics, professionals and small businesses with React/Next.js, SEO and Vercel deploys."
         ],
         "tech": [
           "Next.js",
@@ -122,7 +123,7 @@
         "role": "iOS Developer - Contractor",
         "company": "Hapvida Saúde - Remote",
         "period": "Jun 2022 – Jun 2023",
-        "headline": "Developed iOS features for the app of one of Brazil's largest health insurers, with innovation, product and design teams.",
+        "headline": "Developed iOS features for the app of Hapvida, Brazil's largest health insurer with 8M+ members, with innovation, product and design teams.",
         "bullets": [
           "Implemented and maintained the digital prescription module and evolved critical application journeys.",
           "Integrated REST APIs, handled state management and errors, and improved reliability across critical flows.",
@@ -199,7 +200,7 @@
         ]
       },
       "onemedia": {
-        "summary": "Modular digital platform with operational dashboards and integrations for the OOH media workflow.",
+        "summary": "DOOH media platform used by 20 companies, with operational dashboards and integrations for the OOH media workflow.",
         "details": [
           "Full-stack development with Next.js, React, Tailwind CSS, and Firebase.",
           "Integrations with Google Maps, Instagram, WhatsApp Business, and payment gateways, plus architecture, documentation, and code review."
