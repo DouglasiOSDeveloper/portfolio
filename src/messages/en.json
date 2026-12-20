@@ -25,7 +25,7 @@
   "about": {
     "kicker": "About",
     "title": "Mobile‑first, with deep iOS expertise and end‑to‑end ownership",
-    "desc": "Software Engineer with <b>4+ years</b> of experience building mobile and web products end to end: from <b>native iOS</b> (Swift, SwiftUI, UIKit) or Flutter apps to Node.js backends and AWS infrastructure. I have shipped apps to the App Store and Google Play in healthcare (Hapvida), mobility and B2B platforms, working in teams of 3–7 people alongside <b>Product and UX/UI</b>.",
+    "desc": "Mobile and full-stack Software Engineer with <b>4+ years</b> shipping products end to end: <b>native iOS</b> (Swift/SwiftUI) and Flutter apps, Node.js backends and AWS infrastructure. I currently build the AutoPop apps (customer and partner), live on the App Store and Google Play, and previously worked on the app of Hapvida, one of Brazil's largest health insurers. I work in teams of 3–7 people with <b>Product and Design</b>, focusing on testable architecture (MVVM-C, Clean Architecture) and safe releases.",
     "qualsTitle": "How I work",
     "quals": [
       "Technical ownership",
@@ -293,7 +293,7 @@
   },
   "contact": {
     "title": "Let’s build something together",
-    "desc": "Open to iOS/Mobile opportunities, full-stack projects, and remote contracts. I can contribute to development, product evolution, integrations, architecture, code review, and end-to-end delivery. Native Portuguese; advanced English reading/writing and intermediate speaking.",
+    "desc": "Open to iOS/Mobile opportunities, full-stack projects, and remote contracts. I can contribute to development, product evolution, integrations, architecture, code review, and end-to-end delivery. Native Portuguese; advanced English (reading, writing and conversation).",
     "chips": ["iOS / Mobile", "Flutter", "Full‑Stack", "AWS", "Remote", "GMT‑3 / UTC-3", "PT / EN"],
     "buttons": {
       "email": "Email",

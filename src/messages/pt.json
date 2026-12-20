@@ -25,7 +25,7 @@
   "about": {
     "kicker": "Sobre",
     "title": "Mobile‑first, com profundidade em iOS e visão end‑to‑end",
-    "desc": "Engenheiro de Software com <b>4+ anos</b> de experiência construindo produtos mobile e web de ponta a ponta: do app <b>iOS nativo</b> (Swift, SwiftUI, UIKit) ou Flutter ao backend em Node.js e à infraestrutura na AWS. Tenho apps publicados na App Store e no Google Play nos setores de saúde (Hapvida), mobilidade e plataformas B2B, atuando em times de 3 a 7 pessoas junto com <b>Produto e UX/UI</b>.",
+    "desc": "Engenheiro de Software mobile e full-stack com <b>4+ anos</b> entregando produtos de ponta a ponta: apps <b>iOS nativos</b> (Swift/SwiftUI) e Flutter, backends em Node.js e infraestrutura na AWS. Hoje desenvolvo os apps AutoPop (cliente e parceiro), publicados na App Store e no Google Play, e já atuei no app da Hapvida, uma das maiores operadoras de saúde do Brasil. Trabalho em times de 3 a 7 pessoas junto a <b>Produto e Design</b>, com foco em arquitetura testável (MVVM-C, Clean Architecture) e releases seguros.",
     "qualsTitle": "Como trabalho",
     "quals": [
       "Ownership técnico",
@@ -293,7 +293,7 @@
   },
   "contact": {
     "title": "Vamos construir algo juntos",
-    "desc": "Aberto a oportunidades em iOS/Mobile, projetos full‑stack e contratos remotos. Posso atuar em desenvolvimento, evolução de produto, integrações, arquitetura, code review e entregas end‑to‑end. Português nativo e inglês avançado para leitura/escrita, com conversação intermediária.",
+    "desc": "Aberto a oportunidades em iOS/Mobile, projetos full‑stack e contratos remotos. Posso atuar em desenvolvimento, evolução de produto, integrações, arquitetura, code review e entregas end‑to‑end. Português nativo e inglês avançado (leitura, escrita e conversação).",
     "chips": ["iOS / Mobile", "Flutter", "Full‑Stack", "AWS", "Remoto", "GMT‑3 / UTC-3", "PT / EN"],
     "buttons": {
       "email": "Email",
