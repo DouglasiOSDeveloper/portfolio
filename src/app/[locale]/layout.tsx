@@ -117,7 +117,7 @@ export default async function LocaleLayout(props: LayoutProps) {
     image: `${SITE.origin}${OG_IMAGE}`,
     sameAs: [
       "https://github.com/DouglasiOSDeveloper",
-      "https://linkedin.com/in/douglas-figueirôa-1ba2541bb",
+      "https://www.linkedin.com/in/douglasfigueiroa/",
       "https://www.instagram.com/douglas.figueiroa/",
     ],
     knowsAbout: [

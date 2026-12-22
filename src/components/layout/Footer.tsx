@@ -14,7 +14,7 @@ export function Footer() {
             {t("email")}
           </Link>
           <Link
-            href="https://linkedin.com/in/douglas-figueirôa-1ba2541bb"
+            href="https://www.linkedin.com/in/douglasfigueiroa/"
             target="_blank"
             className="hover:underline"
           >

@@ -32,7 +32,7 @@ export function Contact() {
             icon={<Mail size={16} />}
           />
           <ContactBtn
-            href="https://linkedin.com/in/douglas-figueirôa-1ba2541bb"
+            href="https://www.linkedin.com/in/douglasfigueiroa/"
             target="_blank"
             label={t("buttons.linkedin")}
             icon={<Linkedin size={16} />}
